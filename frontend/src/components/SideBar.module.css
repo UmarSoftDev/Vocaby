@@ -1,0 +1,35 @@
+.sidebar {
+  width: 220px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Logo hamesha top pe fix */
+.logoWrapper {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  flex-shrink: 0;
+}
+
+/* Nav ko scrollable banao */
+.navWrapper {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+/* Responsive fix */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px; /* chhoti screen pe width kam */
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 150px; /* aur chhoti screen pe aur kam */
+  }
+}

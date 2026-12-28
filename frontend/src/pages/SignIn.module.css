@@ -1,0 +1,257 @@
+/* ===== Container Layout ===== */
+.container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* ===== Left Side ===== */
+.left {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  opacity: 0;
+  transform: translateX(-100%);
+  animation: slideInLeft 1s ease forwards;
+}
+
+.left h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* ===== Right Side ===== */
+.right {
+  flex: 1;
+  background: #4a3aff;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: translateX(100%);
+  animation: slideInRight 1s ease forwards;
+  animation-delay: 1s;
+}
+
+.rightImage {
+  max-width: 80%;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+}
+
+.rightText {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ===== Founder Section ===== */
+.profile {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+.owner h4 {
+  font-size: 15px;
+}
+.owner p {
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* ===== Social Buttons ===== */
+.socialBtn {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.googleBtn {
+  background: #fff;
+  border: 1px solid #ddd;
+  color: #444;
+}
+.googleBtn:hover {
+  background: #f7f7f7;
+}
+
+.fbBtn {
+  background: #1877f2;
+  color: white;
+}
+.fbBtn:hover {
+  background: #145dbb;
+}
+
+.btnIcon {
+  font-size: 18px;
+}
+
+/* ===== Divider ===== */
+.divider {
+  text-align: center;
+  margin: 5px 0;
+  color: #888;
+}
+
+/* ===== Form ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form label {
+  margin: 10px 0 5px;
+  font-size: 14px;
+}
+
+.form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* ===== Password Wrapper ===== */
+.passwordWrapper {
+  position: relative;
+  width: 100%;
+}
+.passwordWrapper input {
+  padding-right: 40px;
+}
+.eyeIcon {
+  position: absolute;
+  right: 12px;
+  top: 40%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  font-size: 16px;
+}
+
+/* ===== Forgot Password ===== */
+.forgotPassword {
+  text-align: right;
+  margin-top: -4px;
+  margin-bottom: 21px;
+}
+
+.forgotPassword a {
+  font-size: 13px;
+  color: #4a3aff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.forgotPassword a:hover {
+  color: #372eb0;
+}
+
+/* ===== Buttons ===== */
+.signinBtn {
+  padding: 12px;
+  background-color: #4a3aff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+.signinBtn:hover {
+  background-color: #372eb0;
+}
+
+/* ===== Footer Text ===== */
+.footerText {
+  margin-top: 20px;
+  text-align: center;
+  color: #555;
+}
+.footerText a {
+  color: #4a3aff;
+  text-decoration: none;
+}
+
+/* ===== Animations ===== */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  /* image part upar, form niche */
+  .right {
+    order: -1;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .left {
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .form {
+    align-items: center;
+  }
+
+  .form input {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .passwordWrapper {
+    max-width: 350px;
+    width: 100%;
+  }
+
+  .signinBtn,
+  .socialBtn {
+    max-width: 100%;
+  }
+}

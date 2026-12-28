@@ -1,0 +1,45 @@
+.header {
+  height: 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* welcome left, logout right */
+  padding: 0 1rem;
+  font-weight: bold;
+}
+
+.welcome {
+  font-size: 2rem;
+  color: #111827;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  margin-right: 2rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+.logoutBtn:hover {
+  background: #3a2ecc; /* little darker shade on hover */
+  transform: translateY(-1px);
+}
+
+.logoutBtn:active {
+  background: #2e2499; /* even darker for click */
+  transform: translateY(0);
+}
+
+.icon {
+  font-size: 1.2rem;
+}

@@ -1,0 +1,184 @@
+.container {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.header {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #4a3aff;
+}
+
+.loading,
+.error,
+.noData {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-top: 20px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  padding: 15px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #f9f9ff;
+  transition: box-shadow 0.2s ease;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.content {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.level {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #777;
+}
+
+.actions {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.editBtn,
+.deleteBtn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.editBtn {
+  background-color: #4a3aff;
+  color: #fff;
+}
+
+.editBtn:hover {
+  background-color: #3a2bcc;
+}
+
+.deleteBtn {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background-color: #cc3a3f;
+}
+
+/* Edit Form */
+.editForm {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f0f0ff;
+}
+
+.editForm h3 {
+  margin-bottom: 15px;
+  color: #4a3aff;
+}
+
+.editForm input,
+.editForm textarea,
+.editForm select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.editForm textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.editActions {
+  display: flex;
+  gap: 12px;
+}
+
+.editActions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.editActions button:first-child {
+  background-color: #4a3aff;
+  color: #fff;
+}
+
+.editActions button:first-child:hover {
+  background-color: #3a2bcc;
+}
+
+.editActions button:last-child {
+  background-color: #ccc;
+  color: #333;
+}
+
+.editActions button:last-child:hover {
+  background-color: #aaa;
+}
+
+.editFormWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.editFormHeading {
+  font-size: 18px;
+}

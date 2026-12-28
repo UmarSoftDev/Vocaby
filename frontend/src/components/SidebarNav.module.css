@@ -1,0 +1,37 @@
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 6rem;
+}
+
+/* Normal link */
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.5rem;
+  color: #374151;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect */
+.link:hover {
+  background-color: #f3f4f6;
+}
+
+/* Active link */
+.active {
+  color: #4a3aff;
+  background-color: #f0f0ff;
+  font-weight: 550;
+}
+
+/* Icon size */
+.icon {
+  font-size: 2rem;
+}

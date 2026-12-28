@@ -1,0 +1,6 @@
+.main {
+  flex: 1;
+  overflow-y: auto; /* ✅ sirf yahan scroll aayega */
+  padding: 2rem;
+  background: #f9fafb;
+}

@@ -1,0 +1,150 @@
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Chat Header */
+.chatHeader {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.otherUserHeader {
+  color: #ff8c42; /* orange for others */
+}
+
+.unknownUserHeader {
+  color: #888;
+}
+
+/* SCROLL AREA */
+.messagesContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-behavior: smooth;
+}
+
+/* WRAPPER */
+.messageWrapper {
+  width: 100%;
+  display: flex;
+}
+
+.sent {
+  justify-content: flex-end;
+}
+
+.received {
+  justify-content: flex-start;
+}
+
+/* BUBBLE */
+.messageBubble {
+  padding: 10px 14px;
+  border-radius: 16px;
+  max-width: 65%;
+  font-size: 14px;
+  position: relative;
+  word-break: break-word;
+}
+
+/* SENT MESSAGE */
+.sentBubble {
+  background: #d6f0ff;
+  border-radius: 16px 16px 0 16px;
+}
+
+.sentBubble::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  bottom: 0;
+  border-left: 10px solid #d6f0ff;
+  border-top: 10px solid transparent;
+}
+
+/* RECEIVED MESSAGE */
+.receivedBubble {
+  background: #4a90ff;
+  border-radius: 16px 16px 16px 0;
+}
+
+.receivedBubble::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  bottom: 0;
+  border-right: 10px solid #4a90ff;
+  border-top: 10px solid transparent;
+}
+
+/* SENDER NAME STYLING */
+.senderName {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.youName {
+  color: #4a90ff;
+  font-weight: bold;
+}
+
+.otherName {
+  color: black; /* Ali or other users */
+  font-weight: bold;
+}
+
+/* TYPING */
+.typingIndicator {
+  height: 20px;
+  margin-left: 6px;
+  color: #888;
+  font-size: 12px;
+  padding-bottom: 4px;
+}
+
+/* INPUT */
+.inputContainer {
+  display: flex;
+  gap: 6px;
+  padding-top: 8px;
+}
+
+.inputField {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.sendButton {
+  padding: 10px 16px;
+  background: #4a90ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* SCROLLBAR */
+.messagesContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messagesContainer::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 8px;
+}

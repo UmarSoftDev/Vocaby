@@ -1,0 +1,12 @@
+.pageWrapper {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* appLayout ki scrolling block krny k liye */
+}
+
+.scrollArea {
+  flex: 1;
+  overflow-y: auto; /* sirf content scroll hoga */
+  padding: 20px;
+}

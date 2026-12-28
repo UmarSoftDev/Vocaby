@@ -1,0 +1,83 @@
+.container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+  max-width: 100%;
+  /* margin: 0px auto; */
+}
+
+.formTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.input,
+.textarea {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+  font-weight: 300;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #4a3aff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(74, 58, 255, 0.1);
+}
+
+.textarea {
+  resize: none;
+}
+
+.error {
+  font-size: 13px;
+  color: #e63946;
+  margin-top: 4px;
+  display: none; /* default hidden, JS se show karna */
+}
+
+.submitBtn {
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  background: #372ecc;
+}
+
+.submitBtn:disabled {
+  background: #a3a0f5;
+  cursor: not-allowed;
+}

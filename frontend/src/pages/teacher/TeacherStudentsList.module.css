@@ -1,0 +1,46 @@
+/* StudentsList.module.css */
+
+.container {
+  padding: 20px;
+}
+
+.heading {
+  font-size: 26px;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #f3f4f6;
+  padding: 15px;
+  font-size: 1.3rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.table td {
+  padding: 15px;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #ececec;
+}
+
+.viewBtn {
+  padding: 6px 12px;
+  background: #4a3aff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.viewBtn:hover {
+  background: #372ecc;
+}

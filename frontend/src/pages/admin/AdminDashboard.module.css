@@ -1,0 +1,58 @@
+.dashboard {
+  padding: 30px;
+  background-color: #f5f6ff; /* Light subtle background for dashboard */
+  min-height: 85vh;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #3a2bcc;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #3b2bcc;
+  min-height: 250px; /* Increased height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+  color: #3a2bcc; /* Header color */
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 1.4rem;
+  margin: 4px 0;
+  color: #000000; /* Numbers/text below header in black */
+  font-weight: 500;
+}
+
+.error {
+  text-align: center;
+  padding: 20px;
+  color: #ff4a4a;
+  font-size: 1.2rem;
+}

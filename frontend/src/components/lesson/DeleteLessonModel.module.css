@@ -1,0 +1,99 @@
+/* Blur Background */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+/* Modal Box */
+.modal {
+  background: #fff;
+  width: 400px;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 0.9rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.input:focus {
+  border-color: #4a3aff;
+}
+
+/* Password with eye icon */
+.passwordWrapper {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.eyeIcon {
+  position: absolute;
+  right: 12px;
+  top: 45%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+}
+
+/* Buttons */
+.btnGroup {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.saveBtn {
+  flex: 1;
+  margin-right: 10px;
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.saveBtn:hover {
+  background: #372cff;
+}
+
+.cancelBtn {
+  flex: 1;
+  background: #ddd;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cancelBtn:hover {
+  background: #bbb;
+}

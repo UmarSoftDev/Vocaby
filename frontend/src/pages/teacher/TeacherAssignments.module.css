@@ -1,0 +1,369 @@
+.container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+}
+
+/* Header */
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 25px;
+  font-weight: 600;
+  color: #333;
+}
+
+.headerActions {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.createBtn {
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.createBtn:hover {
+  background: #372ecc;
+}
+
+.membersInfo {
+  text-align: right;
+  font-size: 14px;
+  color: #666;
+}
+.membersInfo span {
+  color: #4a3aff;
+  font-weight: 500;
+}
+
+/* Search */
+.searchFilter {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.searchInput,
+.filterDropdown {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.searchInput {
+  flex: 1;
+}
+
+.searchInput:focus,
+.filterDropdown:focus {
+  border-color: #4a3aff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(74, 58, 255, 0.1);
+}
+
+/* Table */
+.tableWrapper {
+  overflow-x: auto;
+  max-height: 400px;
+  overflow-y: auto;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  background: #f8f8fb;
+  text-align: left;
+  padding: 12px;
+  color: #555;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+.actionsCol {
+  text-align: center;
+  width: 120px;
+}
+
+.table td {
+  padding: 12px;
+  border-top: 1px solid #eee;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.iconBtn {
+  background: #4a3aff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fff;
+}
+
+.iconBtn:hover {
+  background: #372ecc;
+}
+
+.noResult {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+/* MODAL */
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modalBox {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 380px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 14px;
+  background: #fff;
+}
+
+.form textarea {
+  min-height: 70px;
+  resize: none;
+}
+
+.closeBtn {
+  margin-top: 15px;
+  background: #eee;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* DELETE MODAL BACKDROP */
+.deleteBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+/* DELETE MODAL BOX */
+.deleteModalBox {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.2s ease-in-out;
+  text-align: center;
+}
+
+.deleteModalBox h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.deleteModalBox p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+/* DELETE MODAL BUTTONS */
+.deleteActions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cancelDeleteBtn {
+  flex: 1;
+  background: #eee;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.cancelDeleteBtn:hover {
+  background: #ddd;
+}
+
+.confirmDeleteBtn {
+  flex: 1;
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.confirmDeleteBtn:hover {
+  background: #251c8c;
+}
+
+/* Submission Detail Modal */
+.detailModal {
+  background: #fff;
+  padding: 25px;
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.subCard {
+  background: #f8f8fb;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.subCard p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.subContent {
+  margin-top: 10px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.htmlContent {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.viewBtn {
+  background: #0d6efd;
+  border: none;
+  padding: 6px 10px;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.viewBtn:hover {
+  background: #0a58ca;
+}
+
+.markBtn {
+  background: #28a745;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.markBtn:hover {
+  background: #218838;
+}
+
+.editAssModelHeading {
+  font-size: 18px;
+}
+.viewSubmissionHeading {
+  font-size: 18px;
+}
+.viewSubmissionTotalSub {
+  font-size: 15px;
+  margin: 8px 0px;
+}
+
+.createAssiHeading {
+  font-size: 18px;
+}

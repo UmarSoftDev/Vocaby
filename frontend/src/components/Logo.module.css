@@ -1,0 +1,25 @@
+.logo {
+  width: 100%; /* sidebar ki full width lega */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* horizontally center */
+  justify-content: center; /* vertically center agar zarurat ho */
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  color: #4a3aff;
+  flex-shrink: 0;
+}
+
+.text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 28px; /* text bara */
+  line-height: 1.2;
+  color: #4a3aff;
+  margin-top: -0.85rem;
+  text-align: center;
+  letter-spacing: 0.3rem;
+}

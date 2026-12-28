@@ -1,0 +1,81 @@
+.container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+/* Title */
+.title,
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Wrapper for each field */
+.label,
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* Inputs & Selects */
+.input,
+input,
+select {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+  font-weight: 300;
+  outline: none;
+  margin-top: 5px;
+}
+
+.input:focus,
+input:focus,
+select:focus {
+  border-color: #4a3aff;
+  box-shadow: 0 0 0 2px rgba(74, 58, 255, 0.1);
+}
+
+/* Submit Button */
+.submitBtn {
+  background: #4a3aff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  background: #372ecc;
+}
+
+.submitBtn:disabled {
+  background: #a3a0f5;
+  cursor: not-allowed;
+}

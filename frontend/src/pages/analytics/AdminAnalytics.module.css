@@ -1,0 +1,66 @@
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #3a2bcc;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.userRankBox {
+  background: #4a3aff;
+  color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.userName {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.user {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th {
+  background: #3a2bcc;
+  color: white;
+  padding: 12px;
+  font-size: 1.3rem;
+}
+
+.table td {
+  font-size: 1.2rem;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.table tr:nth-child(even) {
+  background: #f7f7ff;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+  color: #3a2bcc;
+  font-size: 1.2rem;
+}

@@ -1,0 +1,49 @@
+.layout {
+  display: flex;
+  height: 100vh; /* full viewport */
+  background-color: #f9fafb;
+  overflow: hidden; /* ❌ outer scroll bar hatane k liye */
+}
+
+.layout > :first-child {
+  width: 240px;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+}
+
+.contentArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  /* ✅ sirf yahan scroll enable hoga */
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* ✅ scrollbar hide karne ka code */
+.contentArea::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.contentArea {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* responsive widths */
+@media (max-width: 1024px) {
+  .layout > :first-child {
+    width: 200px;
+  }
+}
+@media (max-width: 768px) {
+  .layout > :first-child {
+    width: 180px;
+  }
+}
+@media (max-width: 480px) {
+  .layout > :first-child {
+    width: 150px;
+  }
+}

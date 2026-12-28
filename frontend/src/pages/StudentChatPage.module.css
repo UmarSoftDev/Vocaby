@@ -1,0 +1,105 @@
+/* ================================
+ CHAT PAGE LAYOUT
+ Clean • Modern • Responsive
+ ================================ */
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  padding: 20px;
+  gap: 20px;
+  box-sizing: border-box;
+  background: #f6f7fb;
+  font-family: "Inter", sans-serif;
+}
+
+/* LEFT SIDE */
+.leftPanel {
+  width: 260px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* RIGHT SIDE */
+.rightPanel {
+  flex: 1; /* This ensures the chat panel takes up all available space */
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+}
+
+/* DEFAULT */
+.noChat {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: #8e8e8e;
+  font-weight: 500;
+}
+
+/* TAB BAR */
+.tabBar {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid #eee;
+  background: #fafafa;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.tabActive {
+  border-color: #4a6cf7;
+  color: #4a6cf7;
+}
+
+/* STUDENT LIST */
+.listContainer {
+  padding: 10px;
+}
+
+.studentItem {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background: #f4f4f4;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.studentItem:hover {
+  background: #e9e9e9;
+}
+
+/* Scrollbars */
+.leftPanel::-webkit-scrollbar,
+.rightPanel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.leftPanel::-webkit-scrollbar-thumb,
+.rightPanel::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 20px;
+}
+.rightPanel {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}

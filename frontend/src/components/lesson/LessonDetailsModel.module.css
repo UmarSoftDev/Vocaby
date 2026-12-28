@@ -1,0 +1,274 @@
+/* ===============================
+   LessonDetailsModel.module.css
+=============================== */
+
+/* Overlay (bg blur) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Modal Card */
+.modal {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  max-width: 900px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Close Button */
+.closeBtn {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Body */
+.body {
+  margin-bottom: 1rem;
+}
+
+.description {
+  margin-bottom: 1rem;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+/* Media */
+.media {
+  margin-top: 1rem;
+}
+
+/* Video Wrapper for responsive YouTube iframe & videos */
+.videoWrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 ratio */
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.videoWrapper iframe,
+.videoWrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+/* Audio fallback */
+.audio {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Comments Section */
+.commentsSection {
+  margin-top: 1.5rem;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+.commentsSection h3 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.4rem;
+}
+
+/* Input Area */
+.commentInputWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.commentInput {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 56px;
+}
+
+/* Buttons container */
+.commentButtons {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+/* Primary button */
+.btnPrimary {
+  background: #4a3aff;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Secondary button */
+.btnSecondary {
+  background: transparent;
+  color: #333;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btnSecondary:hover {
+  background: #f8f8f8;
+}
+
+/* Danger button */
+.btnDanger {
+  background: #ff4d4f;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btnDanger:hover {
+  background: #e04345;
+}
+
+.btnDanger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Comment actions container */
+.commentActions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Delete button spacing */
+.commentActions .btnDanger {
+  margin-left: 0.5rem;
+}
+
+/* Align Reply button right side */
+.commentActions .btnReply {
+  margin-left: auto;
+}
+
+/* Comments List */
+.commentsList {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.commentWrap {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  padding: 0.8rem;
+  border-radius: 8px;
+}
+
+/* Replies section */
+.replies {
+  margin-top: 0.6rem;
+  margin-left: 1rem;
+  border-left: 2px solid #f2f2f2;
+  padding-left: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.reply {
+  background: #fafafa;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+
+/* Inline reply input */
+.inlineReply {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Footer */
+.footer {
+  text-align: right;
+  font-size: 1rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media (min-width: 1000px) {
+  .modal {
+    max-width: 1000px;
+    padding: 2rem;
+  }
+}
