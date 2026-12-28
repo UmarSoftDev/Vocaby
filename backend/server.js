@@ -21,13 +21,9 @@ const server = http.createServer(app)
 initChat(server)
 
 app.use(cors({
-  origin: (origin, callback) => {
-    console.log("Incoming Origin:", origin);
-
-    callback(null, origin);
-  },
+  origin: "https://vocaby-1c8c2noch-umar-s-team7.vercel.app",
   credentials: true,
-}));
+}))
 
 app.use(express.json())
 app.use(passport.initialize())
