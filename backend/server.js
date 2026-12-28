@@ -21,7 +21,7 @@ const server = http.createServer(app)
 initChat(server)
 
 app.use(cors({
-  origin: 'https://vocaby-five.vercel.app',
+  origin: 'https://vocaby-849oae4tg-umar-s-team7.vercel.app',
   credentials: true,
 }))
 
